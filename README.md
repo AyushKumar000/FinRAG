@@ -2,7 +2,14 @@
 
 **An AI-powered financial document analysis system built using Retrieval-Augmented Generation (RAG), hybrid search, and LLMs to answer questions from SEC 10-K filings with source-backed responses.**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.12-blue?logo=python](https://img.shields.io/badge/Python-3.12-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)" />   \<img src="[https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit](https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit)" />   \<img src="[https://img.shields.io/badge/FAISS-Vector_Search-green](https://img.shields.io/badge/FAISS-Vector_Search-green)" />   \<img src="[https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker)" />   \<img src="[https://img.shields.io/badge/LLM-Groq-orange](https://img.shields.io/badge/LLM-Groq-orange)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.12-blue?logo=python" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi" />
+  <img src="https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit" />
+  <img src="https://img.shields.io/badge/FAISS-Vector_Search-green" />
+  <img src="https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker" />
+  <img src="https://img.shields.io/badge/LLM-Groq-orange" />
+</p>
 
 ---
 
